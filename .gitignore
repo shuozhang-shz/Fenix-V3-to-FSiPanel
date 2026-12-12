@@ -1,0 +1,14 @@
+/runtime/
+/output/
+/release/
+*.s3db
+*.db
+*.sqlite*
+*.rom
+*.index
+*.exe
+*.zip
+*.bin
+*.partial
+/Navdata/
+*.log
